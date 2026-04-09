@@ -1,8 +1,4 @@
-Segue um **README completo**, pronto pra copiar pro seu projeto 👇
-
----
-
-# 🎬 API de Filmes
+# PI de Filmes
 
 API REST desenvolvida com **FastAPI** e **MongoDB**, com operações de CRUD para gerenciamento de filmes.
 
